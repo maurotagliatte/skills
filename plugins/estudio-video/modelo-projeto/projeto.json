@@ -1,0 +1,61 @@
+{
+ "_comentario": "Copie a pasta modelo-projeto/ para <raiz do repositório>/.estudio-video/ e preencha. Só os campos que mudam: o resto vem do PADRAO em skills/design-system/scripts/estudio_ds/projeto.py. Chaves que começam com _ são ignoradas.",
+ "projeto": {
+  "nome": "<Nome da marca>",
+  "descricao": "<o que a marca faz, em uma frase>",
+  "publico": "<para quem são os vídeos>",
+  "idioma": "pt-BR"
+ },
+ "pessoas": {
+  "aprovador": "<quem escolhe o gancho e aprova o vídeo>",
+  "revisor": null,
+  "_revisor_exemplo": {"nome": "<nome>", "papel": "revisão técnica (termos, números, regras do nicho)"},
+  "apresentador": "<quem aparece nos vídeos>"
+ },
+ "pastas": {
+  "videos": "../videos",
+  "fontes_de_verdade": ["<arquivo ou página com oferta, preço e prazos que o CTA pode citar>"]
+ },
+ "formato": {"duracao_max_s": 45},
+ "cores": {
+  "_dica": "papéis, não nomes de cor. Confira o contraste no `check` do HyperFrames.",
+  "fundo": "#faf8f5",
+  "texto": "#222222",
+  "destaque": "#c62f3b",
+  "realce": "#f6d6d2",
+  "acento": "#ef7a6e",
+  "cartao": "rgba(34,34,34,.84)",
+  "apoio": "#66605c"
+ },
+ "fontes": {
+  "pasta": "fontes",
+  "titulo": {"familia": "<fonte serifada ou display>", "arquivos": [
+   {"arquivo": "<Titulo>.ttf", "peso": "200 900", "estilo": "normal"},
+   {"arquivo": "<Titulo>-Italic.ttf", "peso": "200 900", "estilo": "italic"}]},
+  "texto": {"familia": "<fonte sem serifa>", "arquivos": [
+   {"arquivo": "<Texto>.ttf", "peso": "200 800", "estilo": "normal"}]}
+ },
+ "cta": {
+  "_dica": "CTA de conversão (fundo de funil). null tira a linha. Só o que é verdade na data de publicação.",
+  "sub": null,
+  "botao": null,
+  "url": null
+ },
+ "classificacao": {
+  "cta": {
+   "compartilhar": {"frases": ["<Encaminhe para ...>"]},
+   "salvar": {"frases": ["<Salve para ...>"]}
+  },
+  "conceitos": {}
+ },
+ "som": {
+  "biblioteca": null,
+  "_biblioteca_exemplo": "~/Musica/Biblioteca (com Audio/SFX e Audio/Musicas); null = sem biblioteca local"
+ },
+ "elementos": {
+  "pasta": "elementos",
+  "figma": {"arquivo": null, "pagina": null}
+ },
+ "figma": {"pranchas": null},
+ "editor": {"cli": null, "abrir_no": "app HyperFrames Studio (Mac) ou MP4 + contact sheet"}
+}

@@ -1,0 +1,6 @@
+{
+ "versao": 1,
+ "nota": "Central vazia do plugin. A central de verdade fica no projeto: .estudio-video/elementos/elementos.json (ver references/central-de-elementos.md).",
+ "figma": {"arquivo": null, "pagina": null, "secoes": {}},
+ "elementos": []
+}

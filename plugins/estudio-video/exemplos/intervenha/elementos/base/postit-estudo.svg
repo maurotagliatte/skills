@@ -1,0 +1,57 @@
+<svg width="790" height="670" viewBox="0 0 790 670" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="postit-estudo" data-figma-node="145:24">
+<g id="corpo" filter="url(#filter0_d_146_210)">
+<rect x="70" y="78" width="640" height="480" rx="4" transform="rotate(3 70 78)" fill="#FBE89A"/>
+<text id="titulo" transform="translate(123.621 124.871) rotate(3)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Literata" font-size="56" font-style="italic" font-weight="600" letter-spacing="-0.015em"><tspan x="0" y="88.332">o quadro completo</tspan></text>
+<g id="item-1" clip-path="url(#clip0_146_210)">
+<g id="marcador">
+<path id="traco" d="M120.135 286.91C123.92 291.114 127.705 295.318 131.438 300.521C139.057 288.903 146.57 279.283 156.029 270.767" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-1" transform="translate(178.836 255.94) rotate(3)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Anamnese dirigida</tspan></text>
+</g>
+<g id="item-2" clip-path="url(#clip1_146_210)">
+<g id="marcador_2">
+<path id="traco_2" d="M116.785 350.822C120.571 355.026 124.356 359.23 128.089 364.433C135.707 352.816 143.221 343.196 152.68 334.679" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-2" transform="translate(175.487 319.852) rotate(3)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Exame certo, hora certa</tspan></text>
+</g>
+<g id="item-3" clip-path="url(#clip2_146_210)">
+<g id="marcador_3">
+<path id="traco_3" d="M131.46 395.652C130.042 403.588 129.624 411.577 128.206 419.514" stroke-width="7" stroke-linecap="round" stroke="#D0303F"/>
+<circle id="ponto" cx="128.708" cy="429.054" r="4.5" fill="#D0303F"/>
+</g>
+<text id="item-3" transform="translate(172.138 383.764) rotate(3)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Alarme? Reavalie j&#xe1;</tspan></text>
+</g>
+<g id="item-4" clip-path="url(#clip3_146_210)">
+<g id="marcador_4">
+<path id="traco_4" d="M110.087 478.647C113.872 482.851 117.657 487.055 121.39 492.257C129.008 480.64 136.522 471.02 145.981 462.504" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-4" transform="translate(168.788 447.677) rotate(3)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Passagem por escrito</tspan></text>
+</g>
+</g>
+<rect id="fita" x="285" y="48" width="210" height="58" transform="rotate(-5 285 48)" fill="#FDFAF6" fill-opacity="0.72"/>
+</g>
+<defs>
+<filter id="filter0_d_146_210" x="4.87891" y="60" width="744.244" height="592.837" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="22"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_146_210"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_146_210" result="shape"/>
+</filter>
+<clipPath id="clip0_146_210">
+<rect width="536" height="64" fill="white" transform="translate(116.921 252.695) rotate(3)"/>
+</clipPath>
+<clipPath id="clip1_146_210">
+<rect width="536" height="64" fill="white" transform="translate(113.572 316.607) rotate(3)"/>
+</clipPath>
+<clipPath id="clip2_146_210">
+<rect width="536" height="64" fill="white" transform="translate(110.223 380.52) rotate(3)"/>
+</clipPath>
+<clipPath id="clip3_146_210">
+<rect width="536" height="64" fill="white" transform="translate(106.873 444.432) rotate(3)"/>
+</clipPath>
+</defs>
+</svg>

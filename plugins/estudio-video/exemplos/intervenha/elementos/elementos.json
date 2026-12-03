@@ -1,0 +1,258 @@
+{
+ "versao": 1,
+ "figma": {
+  "arquivo": "2PN30HL6knDZ2JVS2eU4OJ",
+  "pagina": "06 · Elementos · Reels",
+  "pagina_node_id": "145:5",
+  "secoes": {
+   "base": "145:6",
+   "black-friday-2026": "145:7"
+  }
+ },
+ "nota_campos": "campos = <text id=...> (svgIdAttribute); 1 <tspan> por linha. Gerado do Figma em 2026-11-26.",
+ "elementos": [
+  {
+   "id": "banner-papel",
+   "nome": "Banner papel com sombra (2 linhas)",
+   "serie": "base",
+   "figma_node_id": "145:18",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-18",
+   "arquivo_svg": "base/banner-papel.svg",
+   "arquivo_png": "base/banner-papel@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "linha",
+     "padrao": "todos somos médicos, mas não seja o"
+    },
+    {
+     "id": "destaque",
+     "padrao": "médico do dia seguinte"
+    }
+   ],
+   "uso": "Banner padrão de GANCHO (0-3 s) e RE-GANCHO: recado em papel, linha pequena Jakarta 600 40 px + destaque Literata 600 68 px em Caneta sublinhado. Destaque até ~22 caracteres. Posição: x 110, top 210 (largura 860, faixa 170-640); rotação -2° no HTML (o SVG sai reto).",
+   "animacao_sugerida": "entrar: escala 1,06→1 (ou y -30→0 back.out 0,35 s); sublinhado scaleX 0→1 em 0,55 s na palavra + pulso 1,05; woosh",
+   "atualizado": "2026-11-26",
+   "notas": "sublinhado é um <rect id=sublinhado> com a largura do destaque do Figma: com texto novo, recalcule a largura (ou refaça em HTML com tarja_papel)"
+  },
+  {
+   "id": "banner-papel-curto",
+   "nome": "Banner papel com sombra (1 linha)",
+   "serie": "base",
+   "figma_node_id": "145:14",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-14",
+   "arquivo_svg": "base/banner-papel-curto.svg",
+   "arquivo_png": "base/banner-papel-curto@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "destaque",
+     "padrao": "médico do dia seguinte"
+    }
+   ],
+   "uso": "Mesma peça do banner-papel só com o destaque (gancho curto de 1 linha). Posição: x 110, top 210.",
+   "animacao_sugerida": "entrar + sublinhado desenha na palavra",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "postit-estudo",
+   "nome": "Post-it de estudo",
+   "serie": "base",
+   "figma_node_id": "145:24",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-24",
+   "arquivo_svg": "base/postit-estudo.svg",
+   "arquivo_png": "base/postit-estudo@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "titulo",
+     "padrao": "o quadro completo"
+    },
+    {
+     "id": "item-1",
+     "padrao": "Anamnese dirigida"
+    },
+    {
+     "id": "item-2",
+     "padrao": "Exame certo, hora certa"
+    },
+    {
+     "id": "item-3",
+     "padrao": "Alarme? Reavalie já"
+    },
+    {
+     "id": "item-4",
+     "padrao": "Passagem por escrito"
+    }
+   ],
+   "uso": "Momento de estudo/insight ('anota isso'): substitui o cartão escuro do checklist 'o quadro completo'. Post-it amarelo (apoio/post-it) girado -3°, fita Papel, título Literata itálico 56 px, 2-4 itens Jakarta 600 36 px (≤ 24 caracteres) com marcador desenhado ✓ (traco) ou ! (traco_3 + ponto). Para 2-3 itens, esvazie/remova o grupo item-N. Posição: centralizado (x ≈ 145), topo 170-200 ou centro da tela; fora de y > 1500.",
+   "animacao_sugerida": "cair: y -420→0 com rotação -10°→-3° e quique (back.out 0,42 s), pop_a no pouso; itens entram um a um na fala com o traço do marcador desenhando",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "postit-pauta",
+   "nome": "Folha pautada de estudo",
+   "serie": "base",
+   "figma_node_id": "145:45",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-45",
+   "arquivo_svg": "base/postit-pauta.svg",
+   "arquivo_png": "base/postit-pauta@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "titulo",
+     "padrao": "o quadro completo"
+    },
+    {
+     "id": "item-1",
+     "padrao": "Anamnese dirigida"
+    },
+    {
+     "id": "item-2",
+     "padrao": "Exame certo, hora certa"
+    },
+    {
+     "id": "item-3",
+     "padrao": "Alarme? Reavalie já"
+    },
+    {
+     "id": "item-4",
+     "padrao": "Passagem por escrito"
+    }
+   ],
+   "uso": "Variante caderno do postit-estudo: folha Papel pautada (apoio/pauta, linhas de 64 px alinhadas aos itens), margem Coral, fita Grifo, rotação -1,5°. Mesmo uso e posição do postit-estudo (720 px de largura).",
+   "animacao_sugerida": "cair (como o post-it) e itens na fala; o traço dos marcadores desenha",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "avatar-plantonista",
+   "nome": "Avatar · plantonista",
+   "serie": "base",
+   "figma_node_id": "145:74",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-74",
+   "arquivo_svg": "base/avatar-plantonista.svg",
+   "arquivo_png": "base/avatar-plantonista@2x.png",
+   "campos_editaveis": [],
+   "uso": "Busto vetorial plano (jaleco Papel, pijama Caneta, estetoscópio Tinta, fundo Azul-caderno, olhos abertos). Desenhado na paleta, sem foto (sem problema de direito de uso). 280×280; sozinho na faixa y 170-640 (left/right 90) ou dentro da rota-plantao.",
+   "animacao_sugerida": "entrar com pop: escala 0,4→1, back.out(2.6) 0,3 s; pop_a",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "avatar-dia-seguinte",
+   "nome": "Avatar · médico do dia seguinte",
+   "serie": "base",
+   "figma_node_id": "145:88",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=145-88",
+   "arquivo_svg": "base/avatar-dia-seguinte.svg",
+   "arquivo_png": "base/avatar-dia-seguinte@2x.png",
+   "campos_editaveis": [],
+   "uso": "Busto vetorial plano do médico que assume (fundo Post-it, pijama Pauta, olhos cansados com olheira). 280×280; mesmo uso do avatar-plantonista.",
+   "animacao_sugerida": "entrar com pop + leve balanço de cansaço (rot ±3°, 2 ciclos)",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "rota-plantao",
+   "nome": "Rota de plantão",
+   "serie": "base",
+   "figma_node_id": "146:148",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=146-148",
+   "arquivo_svg": "base/rota-plantao.svg",
+   "arquivo_png": "base/rota-plantao@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "origem",
+     "padrao": "plantonista"
+    },
+    {
+     "id": "destino",
+     "padrao": [
+      "médico do dia ",
+      "seguinte"
+     ]
+    },
+    {
+     "id": "etiqueta",
+     "padrao": "plantão"
+    }
+   ],
+   "uso": "Plantonista → médico do dia seguinte ligados por UMA rota curva (path id=rota, Caneta 9 px, tracejado 22/16 via stroke-dasharray) com a pílula 'plantão' no meio. Mostra que o plantão chega a quem assume. 900×390; posição x 90, top ~190. Rótulos em Papel: precisam de vídeo escurecido ou fundo. destino tem 2 <tspan> (lista de 2 linhas).",
+   "animacao_sugerida": "desenhar: avatar esquerdo pop → rota desenha da esquerda para a direita (1,0 s, ease none) → pílula pop no meio → avatar direito pop; slide",
+   "atualizado": "2026-11-26",
+   "notas": "o anim 'desenhar' da lib põe pathLength=1 e o traço vira contínuo enquanto desenha; para manter o tracejado, anime uma máscara sobre o path"
+  },
+  {
+   "id": "regancho-bf",
+   "nome": "Re-gancho · Semana de Black Friday",
+   "serie": "black-friday-2026",
+   "figma_node_id": "146:185",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=146-185",
+   "arquivo_svg": "serie-black-friday-2026/regancho-bf.svg",
+   "arquivo_png": "serie-black-friday-2026/regancho-bf@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "sobre",
+     "padrao": "SEMANA DE BLACK FRIDAY"
+    },
+    {
+     "id": "pergunta",
+     "padrao": "Por que você não deve"
+    },
+    {
+     "id": "destaque",
+     "padrao": "economizar?"
+    }
+   ],
+   "uso": "Re-gancho padrão da série, repetido no MEIO dos 3 vídeos (40-60% da duração) para o público reconhecer a série. Mesmo estilo do banner-papel + selo Caneta 'SEMANA DE BLACK FRIDAY'. 860 px; x 110, top 210-250; rotação -2° no HTML; ≥ 3,5 s no ar, sozinho na faixa de cima.",
+   "animacao_sugerida": "carimbo/entrar: selo entra primeiro (y -20→0, 0,2 s), papel desce back.out(1.6) 0,35 s, sublinhado desenha em 'economizar?' com pulso 1,05; woosh",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "etiqueta-bf",
+   "nome": "Etiqueta de preço Black Friday",
+   "serie": "black-friday-2026",
+   "figma_node_id": "146:67",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=146-67",
+   "arquivo_svg": "serie-black-friday-2026/etiqueta-bf.svg",
+   "arquivo_png": "serie-black-friday-2026/etiqueta-bf@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "titulo-1",
+     "padrao": "BLACK"
+    },
+    {
+     "id": "titulo-2",
+     "padrao": "FRIDAY"
+    },
+    {
+     "id": "ano",
+     "padrao": "2026"
+    }
+   ],
+   "uso": "Etiqueta de loja (furo, ilhós, barbante, costura) em Caneta com 'BLACK / FRIDAY', logo Intervenha horizontal mono Papel e o carimbo-bf na quina. Conceito: Black Friday de loja, mas com assinatura Intervenha. 643×985; pendurada no topo (x ≈ 220, y 170-640+), fora do rosto (y ≈ 900). Abertura (0-3 s) ou revelação da oferta/CTA.",
+   "animacao_sugerida": "cair: desce pendurada pelo barbante (y -700→0, back.out 0,6 s), balança 2× (rot ±4°, sine) e o carimbo (g#carimbo) bate; pop_a + impacto/pop_b",
+   "atualizado": "2026-11-26"
+  },
+  {
+   "id": "carimbo-bf",
+   "nome": "Carimbo Edição Intervenha · versão medicina",
+   "serie": "black-friday-2026",
+   "figma_node_id": "146:12",
+   "figma_url": "https://www.figma.com/design/2PN30HL6knDZ2JVS2eU4OJ/?node-id=146-12",
+   "arquivo_svg": "serie-black-friday-2026/carimbo-bf.svg",
+   "arquivo_png": "serie-black-friday-2026/carimbo-bf@2x.png",
+   "campos_editaveis": [
+    {
+     "id": "linha-1",
+     "padrao": "EDIÇÃO"
+    },
+    {
+     "id": "linha-2",
+     "padrao": "INTERVENHA"
+    },
+    {
+     "id": "linha-3",
+     "padrao": "versão medicina"
+    }
+   ],
+   "uso": "Carimbo redondo (disco Papel, tinta Caneta, aro pontilhado, textura de falhas em g#textura) que assina as peças da série; fecho no CTA ou sobre a etiqueta-bf. 300×300, girar -12° no uso.",
+   "animacao_sugerida": "carimbo: escala 3→0,94 em 0,16 s (power3.in), assenta back.out(4) 0,3 s, flash Papel e sacudida de 3 quadros; impacto + pop_b",
+   "atualizado": "2026-11-26"
+  }
+ ]
+}

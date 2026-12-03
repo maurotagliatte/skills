@@ -1,0 +1,22 @@
+{
+ "funil": "topo",
+ "tipos": [
+  "identificacao",
+  "evento"
+ ],
+ "objetivo": "compartilhar",
+ "evento": "black-friday",
+ "palavras": [
+  "passagem de plantão",
+  "black friday",
+  "polêmico",
+  "médico do dia seguinte"
+ ],
+ "justificativa": "dor que qualquer plantonista reconhece, com provocação ('não seja o médico do dia seguinte'); data de Black Friday. Polêmico pedido pelo Mauro fica nas palavras: a matriz aceita só 2 tipos",
+ "quem": "video-editor",
+ "data": "2026-11-26",
+ "kpi_principal": "compart_por_mil",
+ "kpi_texto": "compartilhamentos por mil de alcance",
+ "rotulo": "topo · identificacao+evento · compartilhar · black-friday",
+ "serie": "black-friday-2026"
+}

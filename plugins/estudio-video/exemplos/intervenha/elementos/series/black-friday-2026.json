@@ -1,0 +1,88 @@
+{
+ "id": "black-friday-2026",
+ "nome": "Semana de Black Friday 2026",
+ "tese": "No plantão não tem desconto: o que você não deve economizar",
+ "figma": {
+  "arquivo": "2PN30HL6knDZ2JVS2eU4OJ",
+  "pagina": "06 · Elementos · Reels",
+  "secao": "Série · Black Friday 2026"
+ },
+ "periodo": {
+  "inicio": "2026-11-23",
+  "fim": "2026-11-30"
+ },
+ "classificacao": {
+  "tipos": [
+   "evento"
+  ],
+  "evento": "black-friday"
+ },
+ "paleta": {
+  "base": "estudo (tokens.py): Papel, Tinta, Caneta, Grifo, Coral",
+  "assinatura": [
+   "caneta",
+   "papel",
+   "tinta"
+  ],
+  "regras": [
+   "Caneta + Papel é a cor da série (etiqueta, re-gancho e carimbo)",
+   "amarelo de promoção (tokens.AMARELO_PROMO) só no carimbo sobre fundo vermelho/quente",
+   "nada de preto Black Friday de varejo: a série fica na paleta de estudo"
+  ]
+ },
+ "elementos_fixos": [
+  {
+   "id": "etiqueta-bf",
+   "papel": "gancho/abertura: etiqueta de preço riscada (o que não tem desconto)",
+   "onde": "0-3 s"
+  },
+  {
+   "id": "regancho-bf",
+   "papel": "re-gancho da série no meio de cada vídeo",
+   "onde": "40-60% da duração"
+  },
+  {
+   "id": "carimbo-bf",
+   "papel": "carimbo de fecho no CTA",
+   "onde": "CTA"
+  }
+ ],
+ "abertura": {
+  "elemento": "etiqueta-bf",
+  "anim": "cair",
+  "alternativa_lib": "componentes.etiqueta_riscada(p, id, 0, t1, 'SEMANA DE', 'BLACK FRIDAY', ...)"
+ },
+ "regancho": {
+  "elemento": "regancho-bf",
+  "campos": {
+   "sobre": "SEMANA DE BLACK FRIDAY",
+   "pergunta": "Por que você não deve",
+   "destaque": "economizar?"
+  },
+  "anim": "carimbo",
+  "quando": "no meio de cada vídeo (40-60% da duração), numa pausa entre falas ou sobre um corte; >= 3,5 s no ar (10 palavras: o check pede 0,5 s + 0,3 s por palavra) e sozinho na faixa de cima (nenhum componente ao mesmo tempo)",
+  "top": 250,
+  "fallback_linha": "Semana de Black Friday · por que você",
+  "fallback_destaque": "não deve economizar?"
+ },
+ "fecho": {
+  "elemento": "carimbo-bf",
+  "via": "cta.carimbo",
+  "selo": "BLACK FRIDAY",
+  "paleta": "caneta",
+  "nota": "o carimbo do CTA vem de classificacao.direcao(...)['cta']['carimbo'] (cta.cta); o SVG carimbo-bf substitui quando chegar"
+ },
+ "som": [
+  "impacto + pop_b no carimbo (único impacto permitido)",
+  "pop_a no post-it/etiqueta que cai"
+ ],
+ "videos": [
+  "reel-gravacao-2611",
+  "reel-bf-b-plantao",
+  "reel-bf-c-estudo"
+ ],
+ "historico": [
+  "2026-11-26 · criada pelo video-design-system a partir do pedido do Mauro (re-gancho fixo 'Semana de Black Friday · por que você não deve economizar?'); ids de elemento a conferir com o manifesto do Figma (elementos.conferir_serie)",
+  "2026-11-26 · elementos exportados do Figma (etiqueta-bf, regancho-bf, carimbo-bf); campos do re-gancho passam a sobre/pergunta/destaque (camadas do Figma: 'economizar?' em Caneta sublinhado); etiqueta-bf é etiqueta de loja em Caneta com logo e carimbo (não riscada) — a etiqueta riscada continua na lib (componentes.etiqueta_riscada)"
+ ]
+}
