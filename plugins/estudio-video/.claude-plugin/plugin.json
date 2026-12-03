@@ -1,0 +1,10 @@
+{
+  "name": "estudio-video",
+  "description": "Produção de vídeos curtos verticais (Reels, Shorts, TikTok) ponta a ponta para qualquer marca: curadoria de brutos, classificação, storytelling em cadeia de perguntas, design system HyperFrames, edição, som, QA e KPIs, com humanos só nas decisões. A marca de cada cliente fica em .estudio-video/ no repositório dele.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Mauro"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["reels", "shorts", "hyperframes", "video", "storytelling", "design-system"]
+}

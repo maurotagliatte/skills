@@ -1,0 +1,69 @@
+<svg width="870" height="674" viewBox="0 0 870 674" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="postit-pauta" data-figma-node="145:45">
+<g id="corpo" filter="url(#filter0_d_146_231)">
+<g clip-path="url(#clip0_146_231)">
+<rect x="70" y="78" width="720" height="484" rx="6" transform="rotate(1.5 70 78)" fill="#FDFAF6"/>
+<rect id="margem" x="161.968" y="80.4082" width="3" height="484" transform="rotate(1.5 161.968 80.4082)" fill="#F4736B" fill-opacity="0.8"/>
+<rect id="pauta" x="57.5396" y="553.837" width="720" height="2" transform="rotate(1.5 57.5396 553.837)" fill="#BCD3EA"/>
+<rect id="pauta_2" x="59.2153" y="489.859" width="720" height="2" transform="rotate(1.5 59.2153 489.859)" fill="#BCD3EA"/>
+<rect id="pauta_3" x="60.8906" y="425.881" width="720" height="2" transform="rotate(1.5 60.8906 425.881)" fill="#BCD3EA"/>
+<rect id="pauta_4" x="62.5659" y="361.903" width="720" height="2" transform="rotate(1.5 62.5659 361.903)" fill="#BCD3EA"/>
+<rect id="pauta_5" x="64.2412" y="297.925" width="720" height="2" transform="rotate(1.5 64.2412 297.925)" fill="#BCD3EA"/>
+<rect id="pauta_6" x="65.9165" y="233.947" width="720" height="2" transform="rotate(1.5 65.9165 233.947)" fill="#BCD3EA"/>
+<text id="titulo" transform="translate(187.017 117.077) rotate(1.5)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Literata" font-size="56" font-style="italic" font-weight="600" letter-spacing="-0.015em"><tspan x="0" y="88.332">o quadro completo</tspan></text>
+<g id="item-1" clip-path="url(#clip1_146_231)">
+<g id="marcador">
+<path id="traco" d="M187.775 279.152C191.669 283.255 195.563 287.359 199.43 292.462C206.742 280.649 214.002 270.836 223.234 262.074" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-1" transform="translate(245.645 246.656) rotate(1.5)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Anamnese dirigida</tspan></text>
+</g>
+<g id="item-2" clip-path="url(#clip2_146_231)">
+<g id="marcador_2">
+<path id="traco_2" d="M186.1 343.13C189.994 347.233 193.887 351.337 197.755 356.44C205.067 344.627 212.326 334.814 221.559 326.052" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-2" transform="translate(243.97 310.634) rotate(1.5)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Exame certo, hora certa</tspan></text>
+</g>
+<g id="item-3" clip-path="url(#clip3_146_231)">
+<g id="marcador_3">
+<path id="traco_3" d="M201.942 387.56C200.733 395.531 200.524 403.528 199.315 411.499" stroke-width="7" stroke-linecap="round" stroke="#D0303F"/>
+<circle id="ponto" cx="200.065" cy="421.022" r="4.5" fill="#D0303F"/>
+</g>
+<text id="item-3" transform="translate(242.294 374.612) rotate(1.5)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Alarme? Reavalie j&#xe1;</tspan></text>
+</g>
+<g id="item-4" clip-path="url(#clip4_146_231)">
+<g id="marcador_4">
+<path id="traco_4" d="M182.749 471.086C186.643 475.189 190.537 479.293 194.405 484.396C201.716 472.583 208.976 462.77 218.208 454.008" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#2D2729"/>
+</g>
+<text id="item-4" transform="translate(240.619 438.59) rotate(1.5)" fill="#2D2729" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="36" font-weight="600" letter-spacing="0em"><tspan x="0" y="46.688">Passagem por escrito</tspan></text>
+</g>
+</g>
+</g>
+<rect id="fita" x="325" y="48" width="210" height="58" transform="rotate(4 325 48)" fill="#FBD0CB" fill-opacity="0.72"/>
+</g>
+<defs>
+<filter id="filter0_d_146_231" x="17.3306" y="60" width="812.423" height="582.682" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="22"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_146_231"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_146_231" result="shape"/>
+</filter>
+<clipPath id="clip0_146_231">
+<rect x="70" y="78" width="720" height="484" rx="6" transform="rotate(1.5 70 78)" fill="white"/>
+</clipPath>
+<clipPath id="clip1_146_231">
+<rect width="554" height="64" fill="white" transform="translate(183.667 245.033) rotate(1.5)"/>
+</clipPath>
+<clipPath id="clip2_146_231">
+<rect width="554" height="64" fill="white" transform="translate(181.991 309.011) rotate(1.5)"/>
+</clipPath>
+<clipPath id="clip3_146_231">
+<rect width="554" height="64" fill="white" transform="translate(180.316 372.989) rotate(1.5)"/>
+</clipPath>
+<clipPath id="clip4_146_231">
+<rect width="554" height="64" fill="white" transform="translate(178.641 436.967) rotate(1.5)"/>
+</clipPath>
+</defs>
+</svg>

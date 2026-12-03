@@ -1,0 +1,57 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="carimbo-bf" data-figma-node="146:12">
+<circle id="aro" cx="150" cy="150" r="145.5" fill="#FDFAF6" stroke-width="9" stroke="#D0303F"/>
+<circle id="aro-interno" cx="150" cy="150" r="123.5" stroke-width="3" stroke-linecap="round" stroke="#D0303F" stroke-dasharray="2 7"/>
+<g id="texto">
+<text id="linha-1" fill="#D0303F" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="22" font-weight="800" letter-spacing="0.24em" text-anchor="middle"><tspan x="150" y="112.476">EDI&#xc7;&#xc3;O</tspan></text>
+<text id="linha-2" fill="#D0303F" style="white-space: pre" xml:space="preserve" font-family="Plus Jakarta Sans" font-size="30" font-weight="800" letter-spacing="0.04em" text-anchor="middle"><tspan x="150" y="152.74">INTERVENHA</tspan></text>
+<rect id="fio" x="75" y="163.5" width="150" height="3" fill="#D0303F"/>
+<text id="linha-3" fill="#D0303F" style="white-space: pre" xml:space="preserve" font-family="Literata" font-size="27" font-style="italic" font-weight="600" letter-spacing="-0.01em" text-anchor="middle"><tspan x="150" y="202.232">vers&#xe3;o medicina</tspan></text>
+</g>
+<g id="textura" opacity="0.75">
+<ellipse id="falha_1" cx="47.378" cy="155.861" rx="1.289" ry="0.962" fill="#FDFAF6"/>
+<ellipse id="falha_2" cx="101.241" cy="147.895" rx="3.197" ry="3.049" fill="#FDFAF6"/>
+<ellipse id="falha_3" cx="122.625" cy="273.591" rx="2.644" ry="1.708" fill="#FDFAF6"/>
+<ellipse id="falha_4" cx="160.791" cy="264.665" rx="1.395" ry="1.306" fill="#FDFAF6"/>
+<ellipse id="falha_5" cx="170.399" cy="191.401" rx="3.348" ry="3.957" fill="#FDFAF6"/>
+<ellipse id="falha_7" cx="116.316" cy="87.258" rx="1.426" ry="1.699" fill="#FDFAF6"/>
+<ellipse id="falha_8" cx="161.055" cy="250.102" rx="1.826" ry="1.264" fill="#FDFAF6"/>
+<ellipse id="falha_9" cx="102.763" cy="213.766" rx="1.199" ry="1.386" fill="#FDFAF6"/>
+<ellipse id="falha_10" cx="219.212" cy="88.242" rx="1.590" ry="1.529" fill="#FDFAF6"/>
+<ellipse id="falha_11" cx="156.316" cy="36.704" rx="1.340" ry="0.984" fill="#FDFAF6"/>
+<ellipse id="falha_12" cx="188.251" cy="174.355" rx="2.031" ry="2.048" fill="#FDFAF6"/>
+<ellipse id="falha_13" cx="223.383" cy="128.554" rx="2.096" ry="1.881" fill="#FDFAF6"/>
+<ellipse id="falha_14" cx="197.727" cy="72.623" rx="2.098" ry="1.591" fill="#FDFAF6"/>
+<ellipse id="falha_15" cx="147.602" cy="95.389" rx="1.676" ry="1.776" fill="#FDFAF6"/>
+<ellipse id="falha_17" cx="109.784" cy="135.316" rx="1.809" ry="1.473" fill="#FDFAF6"/>
+<ellipse id="falha_18" cx="58.347" cy="221.752" rx="2.843" ry="2.161" fill="#FDFAF6"/>
+<ellipse id="falha_19" cx="230.218" cy="153.199" rx="2.464" ry="2.131" fill="#FDFAF6"/>
+<ellipse id="falha_20" cx="240.941" cy="144.451" rx="3.181" ry="3.030" fill="#FDFAF6"/>
+<ellipse id="falha_21" cx="241.045" cy="240.380" rx="3.241" ry="2.459" fill="#FDFAF6"/>
+<ellipse id="falha_22" cx="217.339" cy="248.337" rx="2.744" ry="2.734" fill="#FDFAF6"/>
+<ellipse id="falha_23" cx="166.816" cy="281.418" rx="1.422" ry="0.885" fill="#FDFAF6"/>
+<ellipse id="falha_24" cx="249.285" cy="163.503" rx="3.077" ry="3.403" fill="#FDFAF6"/>
+<ellipse id="falha_25" cx="104.203" cy="151.541" rx="1.699" ry="1.517" fill="#FDFAF6"/>
+<ellipse id="falha_26" cx="109.458" cy="201.949" rx="1.740" ry="1.869" fill="#FDFAF6"/>
+<ellipse id="falha_27" cx="170.504" cy="183.572" rx="2.560" ry="1.669" fill="#FDFAF6"/>
+<ellipse id="falha_28" cx="222.429" cy="208.389" rx="2.037" ry="1.232" fill="#FDFAF6"/>
+<ellipse id="falha_29" cx="32.925" cy="187.191" rx="1.844" ry="2.136" fill="#FDFAF6"/>
+<ellipse id="falha_30" cx="105.098" cy="95.614" rx="1.899" ry="1.227" fill="#FDFAF6"/>
+<ellipse id="falha_31" cx="191.341" cy="173.392" rx="1.466" ry="1.147" fill="#FDFAF6"/>
+<ellipse id="falha_32" cx="77.941" cy="97.228" rx="1.943" ry="1.795" fill="#FDFAF6"/>
+<ellipse id="falha_33" cx="64.145" cy="134.842" rx="1.301" ry="1.482" fill="#FDFAF6"/>
+<ellipse id="falha_35" cx="215.267" cy="93.195" rx="2.244" ry="2.293" fill="#FDFAF6"/>
+<ellipse id="falha_36" cx="236.905" cy="98.374" rx="3.475" ry="3.409" fill="#FDFAF6"/>
+<ellipse id="falha_37" cx="104.923" cy="167.532" rx="3.432" ry="3.202" fill="#FDFAF6"/>
+<ellipse id="falha_38" cx="53.704" cy="227.941" rx="2.956" ry="2.664" fill="#FDFAF6"/>
+<ellipse id="falha_39" cx="239.347" cy="68.430" rx="1.129" ry="0.928" fill="#FDFAF6"/>
+<ellipse id="falha_40" cx="263.587" cy="143.206" rx="1.385" ry="1.394" fill="#FDFAF6"/>
+<ellipse id="falha_41" cx="180.553" cy="243.583" rx="1.787" ry="1.095" fill="#FDFAF6"/>
+<ellipse id="falha_42" cx="106.241" cy="145.447" rx="1.972" ry="1.401" fill="#FDFAF6"/>
+<ellipse id="falha_43" cx="163.232" cy="272.413" rx="1.764" ry="2.019" fill="#FDFAF6"/>
+<ellipse id="falha_44" cx="44.716" cy="230.964" rx="1.446" ry="1.166" fill="#FDFAF6"/>
+<ellipse id="falha_45" cx="231.564" cy="85.654" rx="1.213" ry="0.846" fill="#FDFAF6"/>
+<ellipse id="falha_46" cx="149.659" cy="234.568" rx="2.275" ry="1.816" fill="#FDFAF6"/>
+</g>
+</g>
+</svg>

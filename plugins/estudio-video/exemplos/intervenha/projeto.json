@@ -1,0 +1,85 @@
+{
+ "_comentario": "Configuração da Intervenha para o plugin estudio-video. Copie esta pasta para <raiz do repositório>/.estudio-video/ (as fontes .ttf vão em fontes/). Só os campos que mudam em relação ao padrão (skills/design-system/scripts/estudio_ds/projeto.py).",
+ "projeto": {
+  "nome": "Intervenha",
+  "descricao": "Mentoria em Medicina de Emergência que profissionaliza médicos recém-formados para o atendimento no pronto-socorro.",
+  "publico": "médicos recém-formados e plantonistas de pronto-socorro",
+  "idioma": "pt-BR"
+ },
+ "pessoas": {
+  "aprovador": "Mauro",
+  "revisor": {"nome": "Stéphanie de Magalhães", "papel": "revisão clínica (conduta, doses, termos)"},
+  "apresentador": "Stéphanie de Magalhães"
+ },
+ "pastas": {
+  "videos": "../videos",
+  "fontes_de_verdade": ["intervenha-site: web/src/content/site.ts"]
+ },
+ "cores": {
+  "_paleta": "paleta de estudo (Papel/Tinta/Caneta/Grifo/Coral), decidida 06/11/2026; Rubor/Rubi/Pele/Carvão/Vinho são legado",
+  "fundo": "#fdfaf6",
+  "texto": "#2d2729",
+  "destaque": "#d0303f",
+  "realce": "#fbd0cb",
+  "acento": "#f4736b",
+  "branco": "#ffffff",
+  "ok": "#3f8f6b",
+  "cartao": "rgba(45,39,41,.84)",
+  "apoio": "#6b5e57",
+  "promo": "#ffd23f",
+  "destaque_claro": "#ff6b74",
+  "destaque_suave": "#ff8a8f",
+  "destaque_sombra": "#8a1a26",
+  "linha": "#e9e1dc",
+  "apoio_claro": "#d9cfca",
+  "texto_suave": "#4a4245",
+  "bolha": "#f1ece6",
+  "costura": "#ede3dc"
+ },
+ "fontes": {
+  "pasta": "fontes",
+  "titulo": {"familia": "Literata", "arquivos": [
+   {"arquivo": "Literata.ttf", "peso": "200 900", "estilo": "normal"},
+   {"arquivo": "Literata-Italic.ttf", "peso": "200 900", "estilo": "italic"}]},
+  "texto": {"familia": "Plus Jakarta Sans", "arquivos": [
+   {"arquivo": "PlusJakartaSans.ttf", "peso": "200 800", "estilo": "normal"}]}
+ },
+ "marcas": {"cobrir_objeto_na_mao": false, "blur_px": 24},
+ "cta": {
+  "sub": "turma fundadora · 10 vagas",
+  "botao": "Quero me candidatar",
+  "url": "intervenha.com.br",
+  "tela_de_marca_no_fim": false
+ },
+ "classificacao": {
+  "cta": {
+   "compartilhar": {"frases": ["Encaminhe para seus colegas médicos.", "Manda para o colega que dá plantão amanhã."]},
+   "comentar": {"frases": ["Comenta aí: você faria igual?", "Comente 60 e eu te mando o checklist."]},
+   "salvar": {"frases": ["Salve para o próximo plantão."]},
+   "seguir": {"frases": ["Siga para ver o próximo caso."]}
+  },
+  "funil": {
+   "topo": {"formato": "gancho que qualquer médico entende sem contexto; caso ou dor reconhecível; nada de produto",
+            "cta": "CTA de audiência (encaminhar, comentar, seguir); sem curso, turma, vagas, candidatura nem URL"},
+   "meio": {"formato": "valor que se guarda: conduta em cadeia, roteiro, checklist; a Stéphanie como referência"},
+   "fundo": {"formato": "prova + oferta real (só o que está em web/src/content/site.ts e vale na data)",
+             "cta": "turma fundadora / candidatura, botão na cor de destaque e URL"}
+  },
+  "tipo": {
+   "identificacao": {"formato": "par para par, dor em lista (estilo dra.izadorarabelo)"},
+   "estudo": {"formato": "conduta em cadeia de perguntas, capítulos, analogia na tela",
+              "som": "slide, pops alternados, bipe de monitor, drop só na parada"}
+  }
+ },
+ "som": {
+  "biblioteca": "/Volumes/Khard/backupkhard/backup/Server/Project",
+  "sfx": "Audio/SFX",
+  "musicas": "Audio/Musicas"
+ },
+ "elementos": {
+  "pasta": "elementos",
+  "figma": {"arquivo": "2PN30HL6knDZ2JVS2eU4OJ", "pagina": "06 · Elementos · Reels"}
+ },
+ "figma": {"pranchas": "2PN30HL6knDZ2JVS2eU4OJ"},
+ "editor": {"motor": "hyperframes", "abrir_no": "app HyperFrames Studio no Mac (não no browser)"}
+}

@@ -1,0 +1,23 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="banner-papel-curto" data-figma-node="145:14" filter="url(#filter0_d_146_206)">
+<rect x="50" y="32" width="860" height="140" rx="8" fill="#FDFAF6"/>
+<g id="grupo-destaque" clip-path="url(#clip0_146_206)">
+<text id="destaque" fill="#D0303F" style="white-space: pre" xml:space="preserve" font-family="Literata" font-size="68" font-weight="600" letter-spacing="-0.025em"><tspan x="118.936" y="125.546">m&#xe9;dico do dia seguinte</tspan></text>
+<rect id="sublinhado" x="118.5" y="132" width="723" height="10" rx="5" fill="#D0303F"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_146_206" x="0" y="0" width="960" height="240" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="18"/>
+<feGaussianBlur stdDeviation="25"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_146_206"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_146_206" result="shape"/>
+</filter>
+<clipPath id="clip0_146_206">
+<rect width="723" height="84" fill="white" transform="translate(118.5 58)"/>
+</clipPath>
+</defs>
+</svg>

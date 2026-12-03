@@ -1,0 +1,81 @@
+{
+ "id": "exemplo-evento",
+ "nome": "Série de exemplo (evento sazonal)",
+ "tese": "o que não tem desconto",
+ "figma": {
+  "arquivo": null,
+  "pagina": null,
+  "secao": null
+ },
+ "periodo": {
+  "inicio": "2026-01-01",
+  "fim": "2026-01-07"
+ },
+ "classificacao": {
+  "tipos": [
+   "evento"
+  ],
+  "evento": "black-friday"
+ },
+ "paleta": {
+  "assinatura": [
+   "destaque",
+   "fundo",
+   "texto"
+  ],
+  "regras": [
+   "destaque + fundo é a cor da série (etiqueta, re-gancho e carimbo)",
+   "cor de promoção (tokens.PROMO) só no carimbo sobre fundo vermelho/quente"
+  ]
+ },
+ "elementos_fixos": [
+  {
+   "id": "etiqueta-bf",
+   "papel": "gancho/abertura: etiqueta de preço riscada (o que não tem desconto)",
+   "onde": "0-3 s"
+  },
+  {
+   "id": "regancho-bf",
+   "papel": "re-gancho da série no meio de cada vídeo",
+   "onde": "40-60% da duração"
+  },
+  {
+   "id": "carimbo-bf",
+   "papel": "carimbo de fecho no CTA",
+   "onde": "CTA"
+  }
+ ],
+ "abertura": {
+  "elemento": "etiqueta-bf",
+  "anim": "cair",
+  "alternativa_lib": "componentes.etiqueta_riscada(p, id, 0, t1, 'SEMANA DE', 'BLACK FRIDAY', ...)"
+ },
+ "regancho": {
+  "elemento": "regancho-bf",
+  "campos": {
+   "sobre": "SEMANA DO EVENTO",
+   "pergunta": "Por que você não deve",
+   "destaque": "economizar?"
+  },
+  "anim": "carimbo",
+  "quando": "no meio de cada vídeo (40-60% da duração), numa pausa entre falas ou sobre um corte; >= 3,5 s no ar (10 palavras: o check pede 0,5 s + 0,3 s por palavra) e sozinho na faixa de cima (nenhum componente ao mesmo tempo)",
+  "top": 250,
+  "fallback_linha": "Semana do evento · por que você",
+  "fallback_destaque": "não deve economizar?"
+ },
+ "fecho": {
+  "elemento": "carimbo-bf",
+  "via": "cta.carimbo",
+  "selo": "BLACK FRIDAY",
+  "paleta": "destaque",
+  "nota": "o carimbo do CTA vem de classificacao.direcao(...)['cta']['carimbo'] (cta.cta); o SVG carimbo-bf substitui quando chegar"
+ },
+ "som": [
+  "impacto + pop_b no carimbo (único impacto permitido)",
+  "pop_a no elemento que cai"
+ ],
+ "videos": [],
+ "historico": [
+  "modelo genérico derivado de uma série real de Black Friday"
+ ]
+}
